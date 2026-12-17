@@ -1,6 +1,6 @@
 // Cantor Stock only. Do not touch Cantor Hours or other caches.
 const PREFIX = 'cantor-stock-';
-const CACHE = PREFIX + 'v1.2.2';
+const CACHE = PREFIX + 'v1.3.0';
 const ROOT = new URL(self.registration.scope);
 const APP = new URL('index.html', ROOT).href;
 const ASSETS = ['index.html','manifest.json','icon-192.png','icon-512.png','apple-touch-icon.png'].map(p => new URL(p,ROOT).href);
